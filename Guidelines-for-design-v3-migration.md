@@ -1,6 +1,8 @@
 ## When you want to work on a page
 
-Design v3 migration is done on the `v3` branch.  Migration tasks are defined in issues, grouped by page. When you want to work on a given issue:
+Design v3 migration is done on the `v3` branch.  Migration tasks are defined in issues (#136 to #142), grouped by page.
+
+When you want to work on a given issue:
 
 1. Assign the issue to yourself
 2. Do some work, write some tests, push to the `v3` branch
