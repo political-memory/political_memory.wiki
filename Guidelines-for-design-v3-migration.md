@@ -15,7 +15,7 @@ Every feature and every bit of a page should be tested when it's pushed to the r
 
 ```python
 from django import test
-from responsediff.test importt ResponseDiffTestMixin
+from responsediff.test import ResponseDiffTestMixin
 
 class MyPageTest(ResponseDiffTestMixin, test.TestCase):
     url = '/representatives/john-doe/'
