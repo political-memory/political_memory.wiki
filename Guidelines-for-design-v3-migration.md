@@ -1,6 +1,7 @@
 ## See v3 migration status
 
 Branch `v3` is continuously deployed there: https://v3-memopol.rhcloud.com/ (as long as no tests fail)
+
 The design v3 mockup: https://v3-memopol.rhcloud.com/static/collected/reference/design-v3/index.html
 
 ## When you want to work on a page
